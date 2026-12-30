@@ -1,8 +1,4 @@
-<h1 align="center">PLD-Prune</h1>
-
-<p align="center">
-  <strong>Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition</strong>
-</p>
+<h1 align="center">PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition</h1>
 
 <p align="center">
   Accepted to <strong>AAAI 2027</strong> (AAAI '27), Montréal, Québec, Canada
